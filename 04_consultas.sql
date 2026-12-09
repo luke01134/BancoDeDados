@@ -1,7 +1,4 @@
 -- =============================================================================
--- Projeto Final - Banco de Dados I (IFSP Câmpus Birigui)
--- Tema: Diário de Bordo de Motocicletas
--- Estudante: Lucas de Lima Rosena de Oliveira (BI303416X)
 -- Arquivo: 04_consultas.sql
 -- Descrição: 12 consultas DQL (Q01 a Q12) executadas sobre o estado de
 --            referência (imediatamente após 01_estrutura.sql, 02_alteracoes.sql
